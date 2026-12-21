@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barry Nauta</title>
+<meta name="description" content="Barry Nauta, enterprise architect in the European public sector. Open source tools for working with Claude Code, a small ontology for personal knowledge bases, and a few Mac apps.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f5f8b'/%3E%3Ctext x='50' y='68' font-size='54' font-family='system-ui,sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EBN%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d2329; --muted: #5b6670; --line: #e4e1da;
+    --card: #ffffff; --accent: #1f5f8b; --accent-soft: #e8f0f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14181c; --fg: #e8eaec; --muted: #9aa5ae; --line: #2a3138;
+      --card: #1b2025; --accent: #7fb6dc; --accent-soft: #1f2d38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
+  header { margin-bottom: 3rem; }
+  .avatar {
+    width: 112px; height: 112px; border-radius: 50%; object-fit: cover; display: block;
+    margin-bottom: 1.5rem; border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(0,0,0,.08);
+  }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 .6rem; letter-spacing: -.02em; }
+  .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 1.25rem; max-width: 40em; }
+  .meta { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-size: .95rem; color: var(--muted); }
+  .meta a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .meta a:hover { text-decoration: underline; }
+  h2 {
+    font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+    margin: 2.75rem 0 1rem; font-weight: 700;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem; }
+  .card {
+    display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 1.1rem 1.2rem 1.2rem; color: inherit; text-decoration: none;
+    transition: border-color .15s, transform .15s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+  .card p { margin: 0; font-size: .93rem; color: var(--muted); line-height: 1.5; }
+  .tag {
+    font-size: .7rem; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+    padding: .1rem .45rem; border-radius: 99px;
+  }
+  footer {
+    margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--line);
+    font-size: .85rem; color: var(--muted);
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="avatar" src="avatar.jpg" width="112" height="112" alt="Barry Nauta">
+    <h1>Barry Nauta</h1>
+    <p class="lead">Enterprise architect in the European public sector: interoperability, architecture governance, data spaces and open source. In my own time I build small tools, mostly around working with AI.</p>
+    <div class="meta">
+      <span>Brussels, Belgium</span>
+      <a href="https://github.com/barrynauta">GitHub</a>
+      <a href="https://ns.nauta.be/">Vocabularies</a>
+    </div>
+  </header>
+
+  <h2>Working with Claude Code</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/barrynauta/quack">
+      <h3>Quack <span class="tag">macOS</span></h3>
+      <p>Talk to Claude Code hands-free. Local speech-to-text in, a spoken answer out, and you can talk over a reply to stop it.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/paddle">
+      <h3>Paddle <span class="tag">MCP</span></h3>
+      <p>Hands on the desktop: operates Mac apps through the accessibility tree instead of screenshots, so each step is cheap.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/sail">
+      <h3>SAIL</h3>
+      <p>Reads a specification the way a builder would, records every gap as a decision, then lets isolated agents build from the specs alone.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/claude-code-skills">
+      <h3>Claude Code skills</h3>
+      <p>The skills I use every day: handoffs between sessions, teaching, an AI wiki and a few more.</p>
+    </a>
+  </div>
+
+  <h2>Knowledge</h2>
+  <div class="grid">
+    <a class="card" href="https://ns.nauta.be/">
+      <h3>kb ontology <span class="tag">RDF</span></h3>
+      <p>A slim core ontology for a personal knowledge base: people, conversations, todos, decisions and where they came from.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/kb-stack-docs">
+      <h3>KB stack</h3>
+      <p>How a local-first markdown knowledge base for LLM retrieval is put together: architecture, conventions and templates.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/aipse">
+      <h3>AIpse</h3>
+      <p>The ideas behind a digital second self.</p>
+    </a>
+  </div>
+
+  <h2>Mac apps and other things</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/barrynauta/focus-board">
+      <h3>Focus Board <span class="tag">macOS</span></h3>
+      <p>Work through the day one task at a time: Eisenhower matrix, Today timeline, Pomodoro. Your tasks stay in your own markdown.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/posture-pal">
+      <h3>Posture Pal <span class="tag">macOS</span></h3>
+      <p>Every 20 minutes a grizzly in a white gi bows and reminds you to sit up straight.</p>
+    </a>
+    <a class="card" href="https://github.com/barrynauta/arbasoen">
+      <h3>arbasoen</h3>
+      <p>Turns genealogy data (GEDCOM) into a family history book, as a PDF via LaTeX.</p>
+    </a>
+  </div>
+
+  <footer>
+    nauta.be · hosted on <a href="https://pages.github.com/">GitHub Pages</a> · no cookies, no tracking
+  </footer>
+</main>
+</body>
+</html>
