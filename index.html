@@ -24,9 +24,9 @@
   }
   main { max-width: 880px; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
   header { margin-bottom: 3rem; }
-  .mark {
-    width: 64px; height: 64px; border-radius: 16px; background: var(--accent); color: #fff;
-    display: grid; place-items: center; font-weight: 700; font-size: 1.5rem; margin-bottom: 1.5rem;
+  .avatar {
+    width: 112px; height: 112px; border-radius: 50%; object-fit: cover; display: block;
+    margin-bottom: 1.5rem; border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--line), 0 6px 18px rgba(0,0,0,.08);
   }
   h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 .6rem; letter-spacing: -.02em; }
   .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 1.25rem; max-width: 40em; }
@@ -60,7 +60,7 @@
 <body>
 <main>
   <header>
-    <div class="mark" aria-hidden="true">BN</div>
+    <img class="avatar" src="avatar.jpg" width="112" height="112" alt="Barry Nauta">
     <h1>Barry Nauta</h1>
     <p class="lead">Enterprise architect in the European public sector: interoperability, architecture governance, data spaces and open source. In my own time I build small tools, mostly around working with AI.</p>
     <div class="meta">
